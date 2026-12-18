@@ -1,0 +1,6 @@
+{
+  "name": "Grand City",
+  "description": "3D open-world city sandbox where you explore on foot and drive a red sports car with mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Grand City</string>
+    <string name="mode_on_foot">ON FOOT</string>
+    <string name="mode_driving">DRIVING</string>
+    <string name="speed_unit">KM/H</string>
+    <string name="action_enter_car">ENTER CAR</string>
+    <string name="action_exit_car">EXIT CAR</string>
+    <string name="action_sprint">SPRINT</string>
+    <string name="action_nitro">BOOST</string>
+    <string name="action_gas">GAS</string>
+    <string name="action_reverse">REV</string>
+    <string name="action_left">Steer left</string>
+    <string name="action_right">Steer right</string>
+    <string name="action_forward">Move forward</string>
+    <string name="action_backward">Move backward</string>
+    <string name="action_camera">Switch camera mode</string>
+    <string name="action_time_of_day">Cycle time of day</string>
+    <string name="action_reset">Reset position</string>
+    <string name="action_toggle_audio">Toggle sound effects</string>
+    <string name="camera_chase">CHASE</string>
+    <string name="camera_classic">CLASSIC</string>
+    <string name="camera_top_down">MAP</string>
+    <string name="time_day">DAY</string>
+    <string name="time_sunset">SUNSET</string>
+    <string name="time_night">NIGHT</string>
+    <string name="car_distance_format">CAR %1$dm</string>
+    <string name="controls_hint_walk">Drag to move • Tap Enter near car</string>
+    <string name="controls_hint_drive">Steer left/right • Hold Gas or Rev</string>
+</resources>
